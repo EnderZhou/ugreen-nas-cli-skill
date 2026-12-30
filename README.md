@@ -38,3 +38,7 @@ python ugreen-nas-cli/scripts/probe.py --doctor
 ## 许可
 
 [MIT](LICENSE) 适用于本项目原创内容。项目由 EnderZhou 独立维护，与绿联及 WorkBuddy 无官方隶属关系。仓库不分发厂商 CLI、官方技能包、插件配置或认证数据。
+
+## 依赖与权利说明
+
+非官方绿联 NAS 助手。依赖 WorkBuddy 绿联云连接器初始化的 unc（https://cli.ugnas.com）及 NAS 授权。可选诊断使用 Python 3.10+。未附厂商 CLI、连接器、技能或凭据。 原创部分采用 MIT。详见 [随包声明](ugreen-nas-cli/NOTICE.txt)。发布前运行 `python verify_rights.py 发行包.zip`，逐一检查技能及专家包。
