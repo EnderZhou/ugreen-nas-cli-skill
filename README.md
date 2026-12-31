@@ -2,6 +2,10 @@
 
 让支持本地命令的 AI 助手通过官方 `unc` 查询和管理 UGREEN NAS。这个社区项目提供中文操作指南和一个仅输出固定字段的诊断脚本。它与 WorkBuddy 绿联云连接器使用同一种 CLI，可复用当前操作系统用户已有的授权。
 
+## 各平台入口
+
+[SkillHub](https://skillhub.cn/skills/indiv-enderzhou/ugreen-nas-cli) · [ClawHub](https://clawhub.ai/enderzhou/ugreen-nas-cli) · [魔搭 ModelScope](https://www.modelscope.cn/skills/zptxwd/ugreen-nas-cli) · [技能派](https://skillpie.cn/skills?skill=ugreen-nas-cli)
+
 ## 先试这三句话
 
 - “检查绿联 NAS 连接，分别说明哪些是已验证的，哪些还未知。隐藏账号和地址。”
